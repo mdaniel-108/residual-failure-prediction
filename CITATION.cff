@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+type: software
+title: "Software failure prediction after preliminary tests pass: code, protocol and aggregate results"
+abstract: "Analysis code, protocol, aggregate results and figures for a study of residual failure prediction among sample-passing programs on two online judges and AI-assisted programming sessions."
+authors:
+  - family-names: Nanaumi
+    given-names: Kenta
+    affiliation: "University of Aizu"
+  - family-names: Muepu
+    given-names: "Daniel M."
+    orcid: "https://orcid.org/0009-0000-0867-3697"
+    affiliation: "University of Aizu"
+  - family-names: Watanobe
+    given-names: Yutaka
+    orcid: "https://orcid.org/0000-0002-0030-3859"
+    affiliation: "University of Aizu"
+  - family-names: Amin
+    given-names: "Md Faizul Ibne"
+    orcid: "https://orcid.org/0009-0001-0722-3536"
+    affiliation: "University of Aizu"
+  - family-names: Kuryu
+    given-names: Misaka
+    affiliation: "University of Aizu"
+date-released: 2026-12-23
+repository-code: "https://github.com/mdaniel-108/residual-failure-prediction"
